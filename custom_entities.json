@@ -1,0 +1,9 @@
+{
+  "_comment": "Add your organisation's sensitive terms here. These are scrubbed from ALL content — both vault reads and direct API calls — before anything reaches Claude.",
+
+  "companies": [
+    { "name": "Acme Corp" },
+    { "name": "Project Phoenix" },
+    { "name": "Operation Nightfall" }
+  ]
+}
